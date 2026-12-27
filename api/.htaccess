@@ -1,0 +1,13 @@
+Options -Indexes
+RewriteEngine On
+
+# Las carpetas internas de la API no se pueden abrir desde el navegador: todo entra por index.php
+RewriteRule ^(core|servicios|controllers|lib|config|tareas|storage)(/|$) - [F,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+<FilesMatch "^(config|bootstrap)\.php$">
+  Require all denied
+</FilesMatch>

@@ -1,0 +1,6 @@
+Fotos libres de uso comercial (no requieren atribución), descargadas de:
+- Unsplash (https://unsplash.com/license): hero, auth, servicio-corte, servicio-fade, galeria-1, galeria-3, galeria-4
+  ids: 1585747860715-2ba37e788b70, 1599351431202-1e0f0137899a, 1593702275687-f8b402bf1fb5,
+       1622286342621-4bd786c2447c, 1622287162716-f311baa1a2b8, 1621605815971-fbc98d665033, 1512690459411-b9245aed614b
+- Pexels (https://www.pexels.com/license/): servicio-barba (3998429), galeria-2 (1813272)
+Cámbialas por fotos reales de tu barbería cuando las tengas (mismo nombre de archivo).

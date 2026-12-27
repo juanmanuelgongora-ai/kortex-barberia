@@ -1,0 +1,27 @@
+# Configuración con contraseñas: nunca se sube (usa api/config/config.example.php como plantilla)
+api/config/config.php
+.env
+.env.*
+
+# Dependencias y compilados
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Datos generados al usar la app (correos de prueba, fotos subidas, marcas de tareas)
+api/storage/correos/*
+!api/storage/correos/.gitkeep
+api/storage/*.txt
+api/uploads/barberos/*
+!api/uploads/barberos/.gitkeep
+
+# Capturas de trabajo (las del README están en docs/capturas)
+capturas/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
