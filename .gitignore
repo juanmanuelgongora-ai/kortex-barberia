@@ -16,7 +16,7 @@ api/uploads/barberos/*
 !api/uploads/barberos/.gitkeep
 
 # Capturas de trabajo (las del README están en docs/capturas)
-capturas/
+/capturas/
 
 # Sistema y editores
 .DS_Store
